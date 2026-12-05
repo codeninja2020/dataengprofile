@@ -352,6 +352,7 @@
       <a href="#pipelines">Pipelines</a>
       <a href="#audit">Audit</a>
       <a href="#product">Voice Product</a>
+      <a href="#ml">Machine Learning</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -613,6 +614,100 @@
         <div class="value-item"><div class="value-num">24/7</div><div class="value-label">AVAILABILITY</div></div>
         <div class="value-item"><div class="value-num">&lt;90s</div><div class="value-label">CALL TO OUTCOME</div></div>
         <div class="value-item"><div class="value-num">0</div><div class="value-label">MISSED FOLLOW-UPS</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MACHINE LEARNING / DATA SCIENCE -->
+  <section id="ml">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-tag">// machine learning &amp; big data science</div>
+        <h2 class="section-title">Graph neural network surrogates for heart mechanics</h2>
+        <p class="section-desc">PhD research at the University of Cape Town: patient-specific finite element models of the left ventricle are accurate but take about 20 minutes per simulation. I built graph neural network surrogates, trained on large sets of simulation results generated on an HPC cluster, that predict the same mechanics in a fraction of a second.</p>
+      </div>
+
+      <div class="flow-row">
+        <div class="flow-step"><div class="flow-node">1</div><div class="flow-title">Imaging</div><div class="flow-sub">MRI to 3D geometry</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">2</div><div class="flow-title">Simulation</div><div class="flow-sub">FE runs on HPC</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">3</div><div class="flow-title">Graph build</div><div class="flow-sub">every Gauss point a node</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">4</div><div class="flow-title">Training</div><div class="flow-sub">GNN + physics loss</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">5</div><div class="flow-title">Calibration</div><div class="flow-sub">GNN inside a genetic algorithm</div></div>
+      </div>
+
+      <div class="card-grid" style="margin-top:36px;">
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Full-mesh graph data pipeline</div>
+            <span class="pill pill-ready">Ready</span>
+          </div>
+          <p class="job-desc">Converts each finite element solution into a graph of the full mesh, without a reduced-order basis. Every Gauss point becomes a node carrying its regional material parameters and the cavity pressure; tens of thousands of nodes per case.</p>
+          <div class="job-metric"><b>16</b> regional stiffness inputs per node</div>
+          <div class="chips"><span class="chip">Python</span><span class="chip">PyTorch Geometric</span><span class="chip">NumPy</span><span class="chip">Slurm / HPC</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Residual GraphSAGE surrogate</div>
+            <span class="pill pill-ready">Ready</span>
+          </div>
+          <p class="job-desc">Six-layer residual GraphSAGE network predicting displacement, strain and stress at every Gauss point. Trained on two ventricles with a third patient held out entirely to test generalisation.</p>
+          <div class="job-metric">Unseen patient displacement <b>R&sup2; = 0.62</b></div>
+          <div class="chips"><span class="chip">PyTorch</span><span class="chip">GraphSAGE</span><span class="chip">GPU</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Physics-informed training</div>
+            <span class="pill pill-ready">Ready</span>
+          </div>
+          <p class="job-desc">Adds the strain energy of the Holzapfel&ndash;Ogden constitutive law and a displacement-continuity term to the loss, so the network learns physically consistent strains rather than fitting data alone.</p>
+          <div class="job-metric">Unseen-patient strain <b>R&sup2; 0.29&ndash;0.31</b> vs <b>&le; 0.02</b> data-only</div>
+          <div class="chips"><span class="chip">PyTorch</span><span class="chip">Continuum mechanics</span><span class="chip">Custom loss</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Patient-specific surrogate</div>
+            <span class="pill pill-ready">Ready</span>
+          </div>
+          <p class="job-desc">A surrogate trained on a single patient's optimisation history predicts a held-out iteration with high accuracy, ready to stand in for the solver during calibration.</p>
+          <div class="job-metric">Displacement <b>R&sup2; = 0.98</b>, volume within <b>0.1%</b></div>
+          <div class="chips"><span class="chip">PyTorch</span><span class="chip">Model validation</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">GA calibration at scale</div>
+            <span class="pill pill-ready">Ready</span>
+          </div>
+          <p class="job-desc">Genetic algorithm calibrating regional myocardial stiffness against clinical volumes, strains and a physics-based pressure&ndash;volume curve, with thousands of candidate evaluations per run.</p>
+          <div class="job-metric">End-diastolic volume matched within <b>0.05%</b></div>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Genetic algorithms</span><span class="chip">FEM</span><span class="chip">HPC</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Inverse unloaded geometry</div>
+            <span class="pill pill-ready">Ready</span>
+          </div>
+          <p class="job-desc">Recovers the stress-free shape of the heart from imaged geometry with an inverse finite element method, and estimates filling pressure from MRI when catheter data is unavailable.</p>
+          <div class="job-metric">MRI pressure estimate within <b>0.06 kPa</b> of catheter</div>
+          <div class="chips"><span class="chip">FEM</span><span class="chip">Medical imaging</span><span class="chip">Python</span></div>
+        </div>
+
+      </div>
+
+      <div class="value-strip">
+        <div class="value-item"><div class="value-num">~20 min</div><div class="value-label">FE SIMULATION</div></div>
+        <div class="value-item"><div class="value-num">0.1 s</div><div class="value-label">GNN PREDICTION (GPU)</div></div>
+        <div class="value-item"><div class="value-num">400 h &rarr; 1.5 h</div><div class="value-label">PER CALIBRATION RUN</div></div>
+        <div class="value-item"><div class="value-num">Every node</div><div class="value-label">FULL-FIELD OUTPUT</div></div>
       </div>
     </div>
   </section>
