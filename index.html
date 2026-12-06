@@ -234,6 +234,17 @@
   .footer-meta{ border-top:1px solid rgba(255,255,255,.1); padding:22px 0; font-size:12.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; color:#8E90AE; }
 
   @media (prefers-reduced-motion: reduce){ *{ transition:none !important; animation:none !important; } }
+  /* data analytics dashboards */
+  .dash-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:28px; }
+  @media (max-width:860px){ .dash-grid{ grid-template-columns:1fr; } }
+  .dash-card{ background:#fff; border-radius:16px; box-shadow:var(--shadow); overflow:hidden; display:flex; flex-direction:column; }
+  .dash-card.wide{ grid-column:1 / -1; }
+  .dash-shot{ display:block; background:#f6f7fb; border-bottom:1px solid rgba(0,0,0,.06); padding:14px; }
+  .dash-shot img{ display:block; width:100%; height:300px; object-fit:contain; border-radius:8px; }
+  .dash-card.wide .dash-shot img{ height:auto; max-height:520px; }
+  @media (max-width:860px){ .dash-shot img{ height:auto; } }
+  .dash-body{ padding:22px 24px 22px; display:flex; flex-direction:column; flex:1; }
+  .dash-body .job-desc{ margin-bottom:14px; }
 </style>
 </head>
 <body>
@@ -252,6 +263,7 @@
         <a href="#product">Voice Product</a>
         <a href="#ml">Machine Learning</a>
         <a href="#proposal">Proposal</a>
+        <a href="#analytics">Analytics</a>
         <a href="#contact">Contact</a>
       </nav>
       <a href="mailto:jambotinashe@gmail.com" class="nav-cta" aria-label="Email Tinashe">
@@ -731,6 +743,80 @@
     </div>
   </section>
 
+  <!-- DATA ANALYTICS -->
+  <section id="analytics">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-tag">data analytics &amp; bi dashboards</div>
+        <h2 class="section-title">Dashboards that turn data into decisions</h2>
+        <p class="section-desc">A selection of BI dashboards and analytical reports across agriculture, live events, mining, marketing and digital products. Click any dashboard to open it full size. Client names withheld.</p>
+      </div>
+
+      <div class="dash-grid">
+        <div class="dash-card wide">
+          <a class="dash-shot" href="assets/dashboards/farm-yield.png" target="_blank" rel="noopener"><img src="assets/dashboards/farm-yield.png" alt="Power BI dashboard of average crop yield by year, crop type and field" loading="lazy"></a>
+          <div class="dash-body">
+            <div class="job-top">
+              <div class="job-title">Farm yield dashboard</div>
+              <span class="pill pill-ready">Power BI</span>
+            </div>
+            <p class="job-desc">Interactive yield dashboard across a commercial farm portfolio, with year and crop slicers, yield trends per crop, and field-level ranking to spot under-performing land.</p>
+            <div class="job-metric"><b>3,253</b> fields &middot; <b>18</b> crop types &middot; 2012&ndash;2022</div>
+            <div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Data modelling</span></div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <a class="dash-shot" href="assets/dashboards/event-ticket-sales.png" target="_blank" rel="noopener"><img src="assets/dashboards/event-ticket-sales.png" alt="Dashboard line chart of daily ticket sales for a music festival" loading="lazy"></a>
+          <div class="dash-body">
+            <div class="job-top">
+              <div class="job-title">Event ticketing dashboard</div>
+              <span class="pill pill-ready">Looker Studio</span>
+            </div>
+            <p class="job-desc">Live sales and gate check-in tracking for a large music festival: ticket-class mix, daily sales trend and customer-level check-in lookup for the operations team.</p>
+            <div class="job-metric"><b>10.5k</b> tickets sold &middot; <b>3.2k</b> unique customers</div>
+            <div class="chips"><span class="chip">Looker Studio</span><span class="chip">SQL</span><span class="chip">Ticketing data</span></div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <a class="dash-shot" href="assets/dashboards/mine-downtime.png" target="_blank" rel="noopener"><img src="assets/dashboards/mine-downtime.png" alt="Bar chart of underground mine equipment downtime by machine type" loading="lazy"></a>
+          <div class="dash-body">
+            <div class="job-top">
+              <div class="job-title">Underground mine downtime analysis</div>
+              <span class="pill pill-ready">Excel</span>
+            </div>
+            <p class="job-desc">Downtime analysis for an underground mining fleet, broken down by cause, machine type and mine section to target maintenance where it saves the most hours.</p>
+            <div class="job-metric">Load-haul-dump units drove <b>19.8k h</b> of <b>39k h</b> downtime</div>
+            <div class="chips"><span class="chip">Excel</span><span class="chip">Pivot analysis</span><span class="chip">Maintenance KPIs</span></div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <a class="dash-shot" href="assets/dashboards/social-campaign.png" target="_blank" rel="noopener"><img src="assets/dashboards/social-campaign.png" alt="Power BI charts of social media impressions, engagements and shares by day and hour" loading="lazy"></a>
+          <div class="dash-body">
+            <div class="job-top">
+              <div class="job-title">Social media campaign report</div>
+              <span class="pill pill-ready">Power BI</span>
+            </div>
+            <p class="job-desc">Year-long Meta (Facebook and Instagram) campaign report for a sponsored brand partnership, finding the posting days and hours that drove reach and engagement.</p>
+            <div class="job-metric"><b>145k</b> impressions &middot; <b>8k</b> engagements from 6 posts</div>
+            <div class="chips"><span class="chip">Power BI</span><span class="chip">Meta Insights</span><span class="chip">Marketing analytics</span></div>
+          </div>
+        </div>
+        <div class="dash-card">
+          <a class="dash-shot" href="assets/dashboards/web-activity.png" target="_blank" rel="noopener"><img src="assets/dashboards/web-activity.png" alt="Power BI chart of website interactions and average session time by site" loading="lazy"></a>
+          <div class="dash-body">
+            <div class="job-top">
+              <div class="job-title">Website user activity assessment</div>
+              <span class="pill pill-ready">Power BI</span>
+            </div>
+            <p class="job-desc">Assessment of user behaviour across three wellness web apps, comparing interactions, session time and new versus returning users to gauge retention.</p>
+            <div class="job-metric"><b>94</b> users &middot; <b>581</b> interactions &middot; <b>2,450</b> session minutes</div>
+            <div class="chips"><span class="chip">Power BI</span><span class="chip">Product analytics</span><span class="chip">Reporting</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- STACK -->
   <section class="tight">
     <div class="wrap">
@@ -803,6 +889,7 @@
             <li><a href="#product">AI voice agent</a></li>
             <li><a href="#ml">Machine learning</a></li>
             <li><a href="#proposal">Platform proposal</a></li>
+            <li><a href="#analytics">Data analytics</a></li>
           </ul>
         </div>
         <div>
