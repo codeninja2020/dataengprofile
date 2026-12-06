@@ -251,6 +251,7 @@
         <a href="#audit">Audit</a>
         <a href="#product">Voice Product</a>
         <a href="#ml">Machine Learning</a>
+        <a href="#proposal">Proposal</a>
         <a href="#contact">Contact</a>
       </nav>
       <a href="mailto:jambotinashe@gmail.com" class="nav-cta" aria-label="Email Tinashe">
@@ -636,6 +637,100 @@
     </div>
   </section>
 
+  <!-- PROPOSAL -->
+  <section id="proposal" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-tag">bid preparation &middot; solution architecture</div>
+        <h2 class="section-title">Digital asset &amp; knowledge platform proposal</h2>
+        <p class="section-desc">Prepared and led an expression-of-interest response for a South African organisation's cloud Digital Asset Management and Knowledge Management platform, bidding on all five work packages. As data engineer and project manager, I owned the architecture, delivery plan, cost model and compliance responses for a four-person team. Client and partner names withheld.</p>
+      </div>
+
+      <div class="flow-row">
+        <div class="flow-step"><div class="flow-node">1</div><div class="flow-title">Edge ingest</div><div class="flow-sub">on-prem NAS cache</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">2</div><div class="flow-title">Verified migration</div><div class="flow-sub">checksummed batches to S3</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">3</div><div class="flow-title">Catalogue &amp; search</div><div class="flow-sub">Glue, OpenSearch, Neptune</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">4</div><div class="flow-title">AI enrichment</div><div class="flow-sub">human-in-the-loop review</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">5</div><div class="flow-title">Operate</div><div class="flow-sub">CloudWatch &rarr; Slack support</div></div>
+      </div>
+
+      <div class="card-grid" style="margin-top:36px;">
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">WP1 &middot; Storage &amp; migration</div>
+            <span class="pill pill-proposed">Proposed</span>
+          </div>
+          <p class="job-desc">Hybrid NAS-to-S3 design: inventory, de-duplicate, parallel stepwise transfer, per-file checksum verification, then archive. S3 lifecycle rules are scoped by classification tag so sensitive content stays in restrictive, in-region storage classes.</p>
+          <div class="job-metric">Sized for a <b>20&ndash;30 TB</b> initial corpus</div>
+          <div class="chips"><span class="chip">S3</span><span class="chip">KMS CMKs</span><span class="chip">Transfer Family</span><span class="chip">Terraform</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">WP2 &middot; Metadata, search &amp; graph</div>
+            <span class="pill pill-proposed">Proposed</span>
+          </div>
+          <p class="job-desc">Glue Data Catalog plus a metadata service, OpenSearch for faceted and vector search, and a Neptune knowledge graph linking assets, people and projects. Audit logs are append-only via S3 Object Lock.</p>
+          <div class="job-metric">Full erasure workflow across <b>indexes, embeddings, graph &amp; backups</b></div>
+          <div class="chips"><span class="chip">Glue</span><span class="chip">OpenSearch</span><span class="chip">Neptune / Gremlin</span><span class="chip">Object Lock</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">WP3 &middot; Identity &amp; compliance</div>
+            <span class="pill pill-proposed">Proposed</span>
+          </div>
+          <p class="job-desc">SSO/MFA through IAM Identity Center or the client's IdP, RBAC/ABAC, network isolation between internal and public zones, and a POPIA data-subject request and consent workflow backed by structured metadata.</p>
+          <div class="job-metric">Single-region data residency, <b>no cross-border transfers</b> by default</div>
+          <div class="chips"><span class="chip">IAM Identity Center</span><span class="chip">SAML / OIDC</span><span class="chip">POPIA</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">WP4 &middot; AI services integration</div>
+            <span class="pill pill-proposed">Proposed</span>
+          </div>
+          <p class="job-desc">Transcription, OCR and object detection on in-region workers. AI-proposed knowledge-base additions land in a staging bucket and only go live after a human reviewer approves them; sensitive inferences run in suggestion-only mode.</p>
+          <div class="job-metric">Every AI decision logged to the <b>append-only audit store</b></div>
+          <div class="chips"><span class="chip">Transcribe</span><span class="chip">Bedrock</span><span class="chip">ECS / Lambda</span><span class="chip">SageMaker</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">WP5 &middot; Managed support</div>
+            <span class="pill pill-proposed">Proposed</span>
+          </div>
+          <p class="job-desc">CloudWatch alarms on pipelines and AI services feed a staffed Slack channel. Runbooks, DR plan and handover training live in a self-hosted OpenProject wiki inside the client's own cloud account.</p>
+          <div class="job-metric">Tested DR as part of <b>migration acceptance</b></div>
+          <div class="chips"><span class="chip">CloudWatch</span><span class="chip">Slack</span><span class="chip">OpenProject</span><span class="chip">GitHub Actions</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Delivery plan &amp; cost model</div>
+            <span class="pill pill-ready">Submitted</span>
+          </div>
+          <p class="job-desc">Eight-stage roadmap from discovery to hypercare, plus a once-off build and recurring monthly cost model, with labour checked against person-day estimates and storage and search rates checked against AWS regional pricing.</p>
+          <div class="job-metric"><b>12&ndash;16 week</b> build to go-live</div>
+          <div class="chips"><span class="chip">Project management</span><span class="chip">AWS Pricing API</span><span class="chip">Bid writing</span></div>
+        </div>
+
+      </div>
+
+      <div class="value-strip">
+        <div class="value-item"><div class="value-num">5 / 5</div><div class="value-label">WORK PACKAGES BID</div></div>
+        <div class="value-item"><div class="value-num">4</div><div class="value-label">PERSON DELIVERY TEAM</div></div>
+        <div class="value-item"><div class="value-num">1 region</div><div class="value-label">IN-COUNTRY DATA RESIDENCY</div></div>
+        <div class="value-item"><div class="value-num">11 / 11</div><div class="value-label">SUBMISSION ITEMS MET</div></div>
+      </div>
+    </div>
+  </section>
+
   <!-- STACK -->
   <section class="tight">
     <div class="wrap">
@@ -707,6 +802,7 @@
             <li><a href="#audit">Data feeds audit</a></li>
             <li><a href="#product">AI voice agent</a></li>
             <li><a href="#ml">Machine learning</a></li>
+            <li><a href="#proposal">Platform proposal</a></li>
           </ul>
         </div>
         <div>
