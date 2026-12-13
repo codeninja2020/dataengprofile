@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tinashe Jambo — Data Engineer &amp; AI Product Builder</title>
-<meta name="description" content="Tinashe Jambo — data engineer and ML researcher in Cape Town. AWS ETL pipelines, graph neural network surrogates, and AI voice-agent products.">
+<title>Tinashe Jambo — Forward Deployed Engineer &amp; Data Engineer</title>
+<meta name="description" content="Tinashe Jambo — Forward Deployed Engineer, data engineer and ML researcher in Cape Town. LLM integration with Claude API and Amazon Bedrock, AWS ETL pipelines, graph neural network surrogates, and AI voice-agent products.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -55,7 +55,7 @@
   .nav-cta svg{ width:20px; height:20px; }
   .nav-toggle{ display:none; background:none; border:none; color:#fff; padding:0 18px 0 4px; cursor:pointer; }
   .nav-toggle svg{ width:22px; height:22px; }
-  @media (max-width:900px){
+  @media (max-width:1060px){
     .nav-pill{ padding-left:0; }
     .nav-toggle{ display:block; }
     nav.links{ position:fixed; top:84px; left:16px; right:16px; flex-direction:column; gap:0; margin:0; background:var(--navy); border-radius:16px; padding:10px 22px; box-shadow:0 20px 40px rgba(0,0,0,.35); opacity:0; pointer-events:none; transform:translateY(-8px); transition:opacity .2s, transform .2s; }
@@ -234,6 +234,9 @@
   .footer-meta{ border-top:1px solid rgba(255,255,255,.1); padding:22px 0; font-size:12.5px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; color:#8E90AE; }
 
   @media (prefers-reduced-motion: reduce){ *{ transition:none !important; animation:none !important; } }
+  .hero-role{ font-size:13px; font-weight:500; text-transform:uppercase; letter-spacing:.1em; color:#D2B3FF; margin-bottom:12px; }
+  .brand, nav.links a{ white-space:nowrap; }
+  @media (min-width:1061px){ nav.links{ gap:18px; margin-right:18px; } nav.links a{ font-size:12px; } .nav-pill{ padding-left:18px; } }
   /* data analytics dashboards */
   .dash-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:28px; }
   @media (max-width:860px){ .dash-grid{ grid-template-columns:1fr; } }
@@ -258,6 +261,7 @@
       </button>
       <nav class="links" id="navLinks">
         <a href="#summary">Summary</a>
+        <a href="#fde">FDE</a>
         <a href="#pipelines">Pipelines</a>
         <a href="#audit">Audit</a>
         <a href="#product">Voice Product</a>
@@ -283,6 +287,7 @@
 
         <div class="slide active">
           <div>
+            <div class="hero-role">Forward Deployed Engineer &middot; Data Engineer</div>
             <h1>I Build The Pipes That Move <span>Your Data.</span></h1>
             <p>Seven production and proof-of-concept pipelines on AWS — from architecture and Terraform to on-call alerting — plus a 36-client data feed audit.</p>
             <div class="btn-row">
@@ -347,8 +352,8 @@
       <div class="services">
         <div>
           <div class="section-tag">What I do</div>
-          <h2 class="section-title">Data Engineering, Machine Learning &amp; AI Products.</h2>
-          <p class="section-desc" style="margin-bottom:28px;">Cape Town-based data engineer and UCT doctoral researcher. I turn manual, spreadsheet-driven processes into scheduled, observable systems — and use the data they produce to train models and power agents.</p>
+          <h2 class="section-title">Forward Deployed Engineering, Data, Machine Learning &amp; AI Products.</h2>
+          <p class="section-desc" style="margin-bottom:28px;">Cape Town-based Forward Deployed Engineer, data engineer and UCT doctoral researcher. I turn manual, spreadsheet-driven processes into scheduled, observable systems — and use the data they produce to train models and power agents.</p>
           <a href="#pipelines" class="btn btn-purple">View the pipelines</a>
         </div>
         <div class="service-list">
@@ -372,6 +377,78 @@
         <div class="stat"><div class="stat-num">36</div><div class="stat-label">Client feeds audited</div></div>
         <div class="stat"><div class="stat-num">1M / 35m</div><div class="stat-label">Records per run</div></div>
         <div class="stat"><div class="stat-num">$15</div><div class="stat-label">Per million-row run</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORWARD DEPLOYED ENGINEERING -->
+  <section id="fde">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-tag">forward deployed engineer</div>
+        <h2 class="section-title">From a client problem to working AI in production</h2>
+        <p class="section-desc">I work close to the people who have the problem, then build and ship the solution: integrating Large Language Models through APIs, mainly the Claude API and Amazon Bedrock, connecting them to real data, and running what I deploy. I also work with the Model Context Protocol (MCP) using FastMCP.</p>
+      </div>
+
+      <div class="flow-row">
+        <div class="flow-step"><div class="flow-node">1</div><div class="flow-title">Discover</div><div class="flow-sub">the client problem and its data</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">2</div><div class="flow-title">Design</div><div class="flow-sub">architecture around real constraints</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">3</div><div class="flow-title">Build</div><div class="flow-sub">LLMs, agents and pipelines</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">4</div><div class="flow-title">Deploy</div><div class="flow-sub">Terraform and CI/CD on AWS</div></div>
+        <div class="flow-connector"></div>
+        <div class="flow-step"><div class="flow-node">5</div><div class="flow-title">Operate</div><div class="flow-sub">monitoring and iteration</div></div>
+      </div>
+
+      <div class="card-grid" style="margin-top:36px;">
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Car-Finder AI</div>
+          </div>
+          <p class="job-desc">A natural language car marketplace. Scheduled pipelines bring dealer listings into the production database, and each dealer has its own agent grounded in that dealer&rsquo;s inventory.</p>
+          <div class="job-metric">One <b>Amazon Bedrock agent</b> per dealer</div>
+          <div class="chips"><span class="chip">Amazon Bedrock</span><span class="chip">Agents</span><span class="chip">n8n</span><span class="chip">Multi-tenant</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">MeshAI: prompt to CAD</div>
+          </div>
+          <p class="job-desc">An Autodesk Fusion add-in that turns a text prompt into geometry. Claude returns a structured design that is rebuilt as native features, and errors go back to the model to be fixed.</p>
+          <div class="job-metric"><b>Self-correcting</b> generation loop</div>
+          <div class="chips"><span class="chip">Claude API</span><span class="chip">Anthropic SDK</span><span class="chip">Python</span><span class="chip">Streaming</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Mining investment research assistant</div>
+          </div>
+          <p class="job-desc">An assistant that answers questions from a curated knowledge base of mineral regulations and legislation, built into a Django application.</p>
+          <div class="job-metric">Cached system prompt, so the corpus is <b>not re-billed</b> per question</div>
+          <div class="chips"><span class="chip">Claude API</span><span class="chip">Django</span><span class="chip">Prompt caching</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Ticketing platform engagement</div>
+          </div>
+          <p class="job-desc">Audited the platform&rsquo;s database, reported the findings to stakeholders, then built the AWS infrastructure and a dashboard for continuous monitoring.</p>
+          <div class="job-metric">Audit &rarr; findings &rarr; <b>working system</b></div>
+          <div class="chips"><span class="chip">RDS MySQL</span><span class="chip">Terraform</span><span class="chip">GitHub Actions</span><span class="chip">Django</span></div>
+        </div>
+
+        <div class="job-card">
+          <div class="job-top">
+            <div class="job-title">Research literature assistant</div>
+          </div>
+          <p class="job-desc">A retrieval-augmented LLM tool that lets researchers query research papers, hosted on a Google Cloud Linux virtual machine.</p>
+          <div class="job-metric"><b>RAG</b> over research papers</div>
+          <div class="chips"><span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">GCP</span></div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -823,6 +900,10 @@
       <div class="section-tag">tech stack</div>
       <h2 class="section-title" style="font-size:22px; margin-bottom:0;">Tools I reach for</h2>
       <div class="stack-cloud">
+        <span class="stack-tag">Claude API</span>
+        <span class="stack-tag">Amazon Bedrock</span>
+        <span class="stack-tag">MCP (FastMCP)</span>
+        <span class="stack-tag">RAG &amp; AI agents</span>
         <span class="stack-tag">AWS Glue</span>
         <span class="stack-tag">AWS Lambda</span>
         <span class="stack-tag">Amazon RDS (SQL Server)</span>
@@ -874,7 +955,7 @@
       <div class="footer-grid">
         <div>
           <p class="footer-brand">Tinashe Jambo</p>
-          <p>Data engineer, ML researcher and AI product builder. Open to conversations about ETL automation, cloud data infrastructure and applied AI.</p>
+          <p>Forward Deployed Engineer, data engineer, ML researcher and AI product builder. Open to conversations about LLM integration, ETL automation, cloud data infrastructure and applied AI.</p>
           <div class="socials">
             <a href="https://www.linkedin.com/in/tinashejambo/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11 21 14v7h-4v-6.2c0-1.5-.03-3.4-2.07-3.4-2.07 0-2.4 1.6-2.4 3.3V21H9z"/></svg></a>
             <a href="https://github.com/codeninja2020" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 015 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0012 2z"/></svg></a>
@@ -884,6 +965,7 @@
         <div>
           <h5>Work</h5>
           <ul>
+            <li><a href="#fde">Forward deployed engineering</a></li>
             <li><a href="#pipelines">Pipelines &amp; systems</a></li>
             <li><a href="#audit">Data feeds audit</a></li>
             <li><a href="#product">AI voice agent</a></li>
@@ -902,7 +984,7 @@
         </div>
       </div>
       <div class="footer-meta">
-        <span>© <span id="yr">2026</span> Tinashe Jambo — Data Engineer</span>
+        <span>© <span id="yr">2026</span> Tinashe Jambo — Forward Deployed Engineer &amp; Data Engineer</span>
         <span>Cape Town, South Africa</span>
       </div>
     </footer>
